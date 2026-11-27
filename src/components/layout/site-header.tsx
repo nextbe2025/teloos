@@ -92,7 +92,7 @@ export function SiteHeader() {
               className="-ml-[21px] shrink-0 transition-transform duration-300 hover:scale-[1.02]"
             >
               <Image
-                src="/brand/Logo Teloos.png"
+                src="/brand/Logo Teloos.webp"
                 alt={siteConfig.name}
                 width={220}
                 height={64}
@@ -242,7 +242,7 @@ export function SiteHeader() {
           <div className="border-brand-blue/10 flex items-center justify-between border-b p-4">
             <Link href="/" onClick={() => setMobileMenuOpen(false)}>
               <Image
-                src="/brand/Logo Teloos.png"
+                src="/brand/Logo Teloos.webp"
                 alt={siteConfig.name}
                 width={220}
                 height={64}

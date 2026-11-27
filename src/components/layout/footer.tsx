@@ -35,7 +35,7 @@ export function Footer() {
           <div className="lg:col-span-2">
             <Link href="/" className="mb-4 inline-block">
               <Image
-                src="/brand/Logo Teloos Branca.png"
+                src="/brand/Logo Teloos Branca.webp"
                 alt={siteConfig.name}
                 width={220}
                 height={64}
