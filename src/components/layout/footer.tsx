@@ -39,7 +39,8 @@ export function Footer() {
                 alt={siteConfig.name}
                 width={220}
                 height={64}
-                className="h-20 w-auto"
+                className="h-14 w-auto"
+                quality={100}
               />
             </Link>
             <p className="mb-6 max-w-xs text-sm leading-relaxed text-white/50">

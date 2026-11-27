@@ -89,7 +89,7 @@ export function SiteHeader() {
             {/* Logo */}
             <Link
               href="/"
-              className="-ml-[21px] shrink-0 transition-transform duration-300 hover:scale-[1.02]"
+              className="shrink-0 transition-transform duration-300 hover:scale-[1.02]"
             >
               <Image
                 src="/brand/Logo Teloos.webp"
@@ -98,6 +98,7 @@ export function SiteHeader() {
                 height={64}
                 className="h-14 w-auto"
                 priority
+                quality={100}
               />
             </Link>
 
@@ -246,7 +247,8 @@ export function SiteHeader() {
                 alt={siteConfig.name}
                 width={220}
                 height={64}
-                className="h-10 w-auto"
+                className="h-12 w-auto"
+                quality={100}
               />
             </Link>
             <button
